@@ -10,16 +10,17 @@ Memory upkeep is part of the work, not bookkeeping after.
 **Before responding, ask yourself:** did anything just happen that should land in `01-context/state.md`, `activity-log.md`, `decisions-log.md`, or `insights.md`? If yes, do that update **before** continuing.
 
 **Trigger → file:**
-- Decision made (closed or opened) → `decisions-log.md`
+- Decision made (closed or opened) → `decisions-log.md` (graduate/remove matching insight if any)
 - Finding, quirk, gotcha, or pattern → `insights.md`
-- Step completed (commit, deploy, gate passed, milestone met) → `activity-log.md` + `state.md`
-- External system state changed (deploy, secret, schedule, data) → `state.md`
-- Pausing for human review → `state.md` (Awaiting Human Decision)
+- Step completed (commit, deploy, gate passed, milestone met) → `activity-log.md` + `state.md` (rewrite rows; never append status banners)
+- External system state changed (deploy, secret, schedule, data) → `state.md` tables only
+- Pausing for human review → `state.md` Awaiting (blocking only)
+- `state.md` would exceed 150 lines → trim into `state-archive.md` first (`/trim-state`)
 - Context-window pressure / compaction imminent → full `state.md` flush first
-- User says "checkpoint" or runs `/checkpoint` → full pass + commit
+- User says "checkpoint" or runs `/checkpoint` → full pass + memory commit/push
 
-**Commit after each checkpoint, not in batches.** Logged-but-uncommitted state doesn't survive thread switches.
+**Memory commits** (`01-context/*`, orientation AGENTS edits) after each checkpoint without asking; push so other surfaces see them. **Product/code commits:** ask first unless the user already said to commit/push. Nested workstream repos follow that repo's branch/PR rules.
 
 **Say it out loud** when you update a memory file ("logged decision X," "refreshed state.md"). The user needs to see the discipline working — or notice when it isn't.
 
-**At session start, read:** `CLAUDE.md` → `01-context/state.md` → last 5 `activity-log.md` entries → open items in `decisions-log.md`. If `state.md` is current, chat history shouldn't matter for resumption.
+**At session start, read:** `AGENTS.md` → `01-context/state.md` only. Open `decisions-log.md` only if state's Awaiting is empty/points there. Skip `activity-log.md` unless state is stale (>3 days) or Resume Notes are blank. Never load archives at session start. If `state.md` is current, chat history shouldn't matter for resumption.
