@@ -1,8 +1,8 @@
 # External link check — 2026-12-07
 
-- **Unique URLs:** 1002
-- **OK:** 209
-- **Failed:** 793
+- **Unique URLs:** 1006
+- **OK:** 243
+- **Failed:** 763
 
 Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 
@@ -10,15 +10,6 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 
 | URL | Status | Detail | Occurrences |
 |-----|--------|--------|-------------|
-| `https://help.elegantthemes.com/en/articles/10365216` | 429 | Too Many Requests | `docs/options-groups/heading-text.md:21`; `docs/options-groups/heading-text.md:31` |
-| `https://help.elegantthemes.com/en/articles/10368052` | 429 | Too Many Requests | `docs/modules/the-divi-toggle-module.md:95` |
-| `https://help.elegantthemes.com/en/articles/10368052-the-toggle-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/toggle.md:23`; `docs/modules/toggle.md:42` |
-| `https://help.elegantthemes.com/en/articles/10368098` | 429 | Too Many Requests | `docs/modules/the-divi-video-module.md:88` |
-| `https://help.elegantthemes.com/en/articles/10368098-the-video-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/video.md:21`; `docs/modules/video.md:40`; `docs/modules/video.md:60` |
-| `https://help.elegantthemes.com/en/articles/10368157` | 429 | Too Many Requests | `docs/modules/the-divi-video-slider-module.md:96` |
-| `https://help.elegantthemes.com/en/articles/10368157-the-video-slider-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/video-slider.md:21`; `docs/modules/video-slider.md:40`; `docs/modules/video-slider.md:60` |
-| `https://help.elegantthemes.com/en/articles/10369762-the-hero-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/fullwidth-header.md:21`; `docs/modules/fullwidth-header.md:41`; `docs/modules/hero.md:21`; `docs/modules/hero.md:41`; `docs/troubleshooting/how-to-create-the-ken-burns-effect-in-divi-5.md:31` |
-| `https://help.elegantthemes.com/en/articles/10371888-essential-wordpress-plugins-for-every-website-top-picks-by-category` | 429 | Too Many Requests | `docs/modules/essential-wordpress-plugins-for-every-website-top-picks-by-category.md:17` |
 | `https://help.elegantthemes.com/en/articles/10373482` | 429 | Too Many Requests | `docs/modules/post-carousel.md:21`; `docs/modules/post-carousel.md:41`; `docs/modules/post-carousel.md:59` |
 | `https://help.elegantthemes.com/en/articles/10454950` | 429 | Too Many Requests | `docs/builder/responsive-options.md:26`; `docs/builder/responsive-options.md:30` |
 | `https://help.elegantthemes.com/en/articles/10469465` | 429 | Too Many Requests | `docs/builder/wireframe-view.md:26`; `docs/builder/wireframe-view.md:30` |
@@ -225,6 +216,7 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 | `https://help.elegantthemes.com/en/articles/15703949-part-12-making-your-divi-5-website-fully-responsive` | 429 | Too Many Requests | `docs/modules/part-12-making-your-divi-5-website-fully-responsive.md:95` |
 | `https://help.elegantthemes.com/en/articles/15704140-part-13-creating-interactive-off-canvas-elements-and-popups-in-divi-5` | 429 | Too Many Requests | `docs/modules/part-13-creating-interactive-off-canvas-elements-and-popups-in-divi-5.md:160` |
 | `https://help.elegantthemes.com/en/articles/15704205-part-14-mastering-the-divi-5-loop-builder` | 429 | Too Many Requests | `docs/modules/part-14-mastering-the-divi-5-loop-builder.md:122` |
+| `https://help.elegantthemes.com/en/articles/15704312-part-15-the-divi-5-power-user-workflow` | 429 | Too Many Requests | `docs/modules/part-15-the-divi-5-power-user-workflow.md:67` |
 | `https://help.elegantthemes.com/en/articles/15704558-part-16-auditing-polishing-and-launching-your-divi-5-website` | 429 | Too Many Requests | `docs/modules/part-16-auditing-polishing-and-launching-your-divi-5-website.md:134` |
 | `https://help.elegantthemes.com/en/articles/15847488-the-grid-editor-in-divi-5` | 429 | Too Many Requests | `docs/builder/the-grid-editor-in-divi-5.md:81` |
 | `https://help.elegantthemes.com/en/articles/15944794-the-payment-button-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/the-payment-button-module-in-divi-5.md:96` |
@@ -234,6 +226,8 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 | `https://help.elegantthemes.com/en/articles/16186978-the-post-filter-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/the-post-filter-module-in-divi-5.md:158` |
 | `https://help.elegantthemes.com/en/articles/16187393-the-post-filter-items-in-divi-5` | 429 | Too Many Requests | `docs/modules/the-post-filter-items-in-divi-5.md:108` |
 | `https://help.elegantthemes.com/en/articles/16196630-the-chart-module-in-divi-5` | 429 | Too Many Requests | `docs/modules/the-chart-module-in-divi-5.md:84` |
+| `https://help.elegantthemes.com/en/articles/16197038-how-to-refresh-the-instagram-access-token` | 429 | Too Many Requests | `docs/modules/how-to-refresh-the-instagram-access-token.md:46` |
+| `https://help.elegantthemes.com/en/articles/16329250-how-to-roll-back-to-a-previous-divi-5-version` | 429 | Too Many Requests | `docs/modules/how-to-roll-back-to-a-previous-divi-5-version.md:48` |
 | `https://help.elegantthemes.com/en/articles/16406268-how-to-connect-the-payment-button-module-to-paypal` | 429 | Too Many Requests | `docs/modules/how-to-connect-the-payment-button-module-to-paypal.md:34` |
 | `https://help.elegantthemes.com/en/articles/16798164-the-divi-ai-agent-in-divi-5` | 429 | Too Many Requests | `docs/modules/how-to-create-a-one-page-website-in-divi-5.md:26`; `docs/modules/the-divi-ai-agent-in-divi-5.md:94` |
 | `https://help.elegantthemes.com/en/articles/16843272-how-to-use-the-divi-ai-agent-in-divi-5` | 429 | Too Many Requests | `docs/modules/the-divi-ai-agent-in-divi-5.md:85` |
@@ -251,6 +245,9 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 | `https://help.elegantthemes.com/en/articles/17438193-the-components-manager-in-divi-5` | 429 | Too Many Requests | `docs/builder/components.md:147` |
 | `https://help.elegantthemes.com/en/articles/17438196-the-slot-module-in-divi-5` | 429 | Too Many Requests | `docs/builder/components.md:148` |
 | `https://help.elegantthemes.com/en/articles/17633664-multi-select-and-bulk-editing-in-divi-5` | 429 | Too Many Requests | `docs/builder/multi-select-and-bulk-editing-in-divi-5.md:70` |
+| `https://help.elegantthemes.com/en/articles/18295275-collaboration-for-your-team-clients-and-agents-using-notes-in-divi-5` | 429 | Too Many Requests | `docs/builder/collaboration-for-your-team-clients-and-agents-using-notes-in-divi-5.md:17` |
+| `https://help.elegantthemes.com/en/articles/18559820-how-to-use-the-divi-5-black-friday-2026` | 429 | Too Many Requests | `docs/troubleshooting/how-to-use-the-divi-5-black-friday-2026.md:17` |
+| `https://help.elegantthemes.com/en/articles/18629609-variable-modes-and-groups-in-divi-5` | 429 | Too Many Requests | `docs/builder/variable-modes-and-groups-in-divi-5.md:17` |
 | `https://help.elegantthemes.com/en/articles/2018037-do-i-lose-my-site-if-i-don-t-renew-my-subscription` | 429 | Too Many Requests | `docs/modules/do-i-lose-my-site-if-i-don-t-renew-my-subscription.md:17` |
 | `https://help.elegantthemes.com/en/articles/2018096-is-there-a-refund-policy` | 429 | Too Many Requests | `docs/modules/is-there-a-refund-policy.md:17` |
 | `https://help.elegantthemes.com/en/articles/2156325-adding-custom-fields-to-bloom-opt-in-forms` | 429 | Too Many Requests | `docs/modules/adding-custom-fields-to-bloom-opt-in-forms.md:17` |
@@ -355,19 +352,14 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 | `https://help.elegantthemes.com/en/articles/2612617-how-to-fix-the-this-file-should-not-be-imported-in-this-context-error-when-importing-a-json-file-in-divi` | 429 | Too Many Requests | `docs/internals/library-import-json.md:363` |
 | `https://help.elegantthemes.com/en/articles/2640459-how-to-translate-the-extra-theme` | 429 | Too Many Requests | `docs/modules/how-to-translate-the-extra-theme.md:17` |
 | `https://help.elegantthemes.com/en/articles/2658752-customize-blog-module-read-more-link-text` | 429 | Too Many Requests | `docs/modules/customize-blog-module-read-more-link-text.md:17` |
-| `https://help.elegantthemes.com/en/articles/2669865-how-to-fix-text-wrapping-issues-on-tablets-and-phones` | 429 | Too Many Requests | `docs/modules/how-to-fix-text-wrapping-issues-on-tablets-and-phones.md:17` |
-| `https://help.elegantthemes.com/en/articles/2678023-how-to-migrate-your-local-host-website-to-a-live-server` | 429 | Too Many Requests | `docs/modules/how-to-migrate-your-local-host-website-to-a-live-server.md:17` |
-| `https://help.elegantthemes.com/en/articles/2678332-how-to-setup-monarch-s-facebook-api` | 429 | Too Many Requests | `docs/modules/how-to-setup-monarch-s-facebook-api.md:17` |
-| `https://help.elegantthemes.com/en/articles/2678819-how-to-troubleshoot-third-party-plugin-conflicts` | 429 | Too Many Requests | `docs/modules/how-to-troubleshoot-third-party-plugin-conflicts.md:17` |
-| `https://help.elegantthemes.com/en/articles/2678903-how-to-build-extra-theme-s-demo-homepage-layout` | 429 | Too Many Requests | `docs/modules/how-to-build-extra-theme-s-demo-homepage-layout.md:17` |
-| `https://help.elegantthemes.com/en/articles/2679518-how-to-vertically-align-content-in-divi` | 429 | Too Many Requests | `docs/modules/how-to-vertically-align-content-in-divi.md:17` |
-| `https://help.elegantthemes.com/en/articles/2679573-how-to-change-your-website-language-for-rtl-support` | 429 | Too Many Requests | `docs/modules/how-to-change-your-website-language-for-rtl-support.md:17` |
-| `https://help.elegantthemes.com/en/articles/2679601-how-to-add-anchor-links-to-specific-sections-inside-the-same-page-layout` | 429 | Too Many Requests | `docs/modules/how-to-add-anchor-links-to-specific-sections-inside-the-same-page-layout.md:17` |
 | `https://help.elegantthemes.com/en/articles/2684047-how-to-convert-a-global-section-row-or-module-to-non-global` | 429 | Too Many Requests | `docs/modules/how-to-convert-a-global-section-row-or-module-to-non-global.md:17` |
 | `https://help.elegantthemes.com/en/articles/2696776-how-to-fix-the-your-elegant-themes-subscription-has-expired-error` | 429 | Too Many Requests | `docs/modules/how-to-fix-the-your-elegant-themes-subscription-has-expired-error.md:17` |
 | `https://help.elegantthemes.com/en/articles/2699953-how-to-add-zoom-in-hover-effect-to-the-image-module` | 429 | Too Many Requests | `docs/modules/how-to-add-zoom-in-hover-effect-to-the-image-module.md:17` |
 | `https://help.elegantthemes.com/en/articles/2703021-how-to-improve-your-website-s-page-speed-score` | 429 | Too Many Requests | `docs/modules/how-to-improve-your-website-s-page-speed-score.md:17` |
+| `https://help.elegantthemes.com/en/articles/2707689-how-to-reduce-spacing-between-elements-in-divi` | 429 | Too Many Requests | `docs/modules/how-to-reduce-spacing-between-elements-in-divi.md:17` |
 | `https://help.elegantthemes.com/en/articles/2711439-how-to-use-the-custom-css-area-in-divi` | 429 | Too Many Requests | `docs/modules/how-to-use-the-custom-css-area-in-divi.md:17` |
+| `https://help.elegantthemes.com/en/articles/2716960-how-to-correct-translation-errors` | 429 | Too Many Requests | `docs/modules/how-to-correct-translation-errors.md:17` |
+| `https://help.elegantthemes.com/en/articles/2717227-how-to-create-and-use-the-ken-burns-effect-in-divi` | 429 | Too Many Requests | `docs/modules/how-to-create-and-use-the-ken-burns-effect-in-divi.md:17` |
 | `https://help.elegantthemes.com/en/articles/2720134-how-to-create-a-staging-site` | 429 | Too Many Requests | `docs/modules/how-to-create-a-staging-site.md:17` |
 | `https://help.elegantthemes.com/en/articles/2720207-how-to-add-font-awesome-social-icons-to-divi-s-primary-menu` | 429 | Too Many Requests | `docs/modules/how-to-add-font-awesome-social-icons-to-divi-s-primary-menu.md:17` |
 | `https://help.elegantthemes.com/en/articles/2720271-how-to-adjust-padding-across-all-modules` | 429 | Too Many Requests | `docs/modules/how-to-adjust-padding-across-all-modules.md:17` |
@@ -377,10 +369,14 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 | `https://help.elegantthemes.com/en/articles/2734187-how-to-use-the-divi-integration-tab` | 429 | Too Many Requests | `docs/modules/how-to-use-the-divi-integration-tab.md:17` |
 | `https://help.elegantthemes.com/en/articles/2743717-how-to-fix-google-maps-javascript-api-error-referernotallowedmaperror` | 429 | Too Many Requests | `docs/modules/how-to-fix-google-maps-javascript-api-error-referernotallowedmaperror.md:17` |
 | `https://help.elegantthemes.com/en/articles/2758142-how-to-fix-slow-loading-websites` | 429 | Too Many Requests | `docs/modules/how-to-fix-slow-loading-websites.md:17` |
+| `https://help.elegantthemes.com/en/articles/2760070-how-to-create-a-one-page-website-with-divi` | 429 | Too Many Requests | `docs/modules/how-to-create-a-one-page-website-with-divi.md:17` |
+| `https://help.elegantthemes.com/en/articles/2767443-how-to-recreate-elegant-themes-hover-effect-example` | 429 | Too Many Requests | `docs/modules/how-to-recreate-elegant-themes-hover-effect-example.md:17` |
 | `https://help.elegantthemes.com/en/articles/2771230-how-to-display-the-cart-icon-on-small-screen-devices` | 429 | Too Many Requests | `docs/modules/how-to-display-the-cart-icon-on-small-screen-devices.md:17` |
 | `https://help.elegantthemes.com/en/articles/2781241-how-to-setup-monarch-s-twitter-api` | 429 | Too Many Requests | `docs/modules/how-to-setup-monarch-s-twitter-api.md:17` |
 | `https://help.elegantthemes.com/en/articles/2781821-how-to-disable-lightbox-on-the-gallery-module` | 429 | Too Many Requests | `docs/modules/how-to-disable-lightbox-on-the-gallery-module.md:17` |
+| `https://help.elegantthemes.com/en/articles/2783784-how-to-include-email-addresses-in-contact-form-submissions-in-divi` | 429 | Too Many Requests | `docs/modules/how-to-include-email-addresses-in-contact-form-submissions-in-divi.md:17` |
 | `https://help.elegantthemes.com/en/articles/2785188-how-to-find-the-divi-version-installed-on-your-website` | 429 | Too Many Requests | `docs/modules/how-to-find-the-divi-version-installed-on-your-website.md:17` |
+| `https://help.elegantthemes.com/en/articles/2789040-how-to-fix-the-slider-module-s-background-images-responsiveness` | 429 | Too Many Requests | `docs/modules/how-to-fix-the-slider-module-s-background-images-responsiveness.md:17` |
 | `https://help.elegantthemes.com/en/articles/2791864-how-to-add-elegant-themes-icons-anywhere-on-your-website` | 429 | Too Many Requests | `docs/modules/how-to-add-elegant-themes-icons-anywhere-on-your-website.md:17` |
 | `https://help.elegantthemes.com/en/articles/2793798-how-to-use-the-divi-dot-navigation` | 429 | Too Many Requests | `docs/modules/how-to-use-the-divi-dot-navigation.md:17` |
 | `https://help.elegantthemes.com/en/articles/2797523-how-to-delete-all-accounts-from-bloom-and-divi-email-module` | 429 | Too Many Requests | `docs/modules/how-to-delete-all-accounts-from-bloom-and-divi-email-module.md:17` |
@@ -756,47 +752,21 @@ Allowlist: `scripts/external_link_allowlist.txt` (substring match per line).
 | `https://help.elegantthemes.com/en/articles/9910009-how-to-delete-all-presets-and-global-variables-on-a-divi-website` | 429 | Too Many Requests | `docs/modules/how-to-delete-all-presets-and-global-variables-on-a-divi-website.md:55` |
 | `https://help.elegantthemes.com/en/articles/9955331-the-divi-menu-module` | 429 | Too Many Requests | `docs/modules/the-divi-menu-module.md:17` |
 | `https://help.elegantthemes.com/en/articles/9973580-divi-5-update-status` | 429 | Too Many Requests | `docs/builder/divi-5-release-history.md:18` |
+| `https://help.elegantthemes.com/en/articles/9973584-how-to-update-the-divi-5-theme` | 429 | Too Many Requests | `docs/builder/how-to-update-the-divi-5-theme.md:17` |
 | `https://help.elegantthemes.com/en/articles/9996489-the-section-in-divi-5` | 429 | Too Many Requests | `docs/modules/the-section-in-divi-5.md:20`; `docs/troubleshooting/how-to-create-the-ken-burns-effect-in-divi-5.md:29` |
 | `https://help.elegantthemes.com/en/collections/13895918-flexbox-layout-system` | 429 | Too Many Requests | `docs/builder/flexbox.md:27`; `docs/builder/flexbox.md:37` |
 | `https://help.elegantthemes.com/en/collections/15495410-css-grid-layout-system` | 429 | Too Many Requests | `docs/builder/css-grid.md:26`; `docs/builder/css-grid.md:36` |
 | `https://twitter.com/intent/tweet?url={permalink}` | 400 | Bad Request | `docs/theme-options/integration.md:62` |
-| `https://www.elegantthemes.com` | 429 | Too Many Requests | `docs/builder/build-custom-loops-using-loop-builder-in-divi-5.md:278` |
-| `https://www.elegantthemes.com/account` | 429 | Too Many Requests | `docs/builder/how-to-rollback-to-divi-4.md:58` |
-| `https://www.elegantthemes.com/blog/` | 429 | Too Many Requests | `docs/builder/understanding-divi-s-new-flexbox-layout.md:226` |
-| `https://www.elegantthemes.com/blog/divi-resources/building-interactive-image-cards-with-divi-5s-group-carousel-module` | 429 | Too Many Requests | `docs/modules/group-carousel.md:252` |
-| `https://www.elegantthemes.com/blog/divi-resources/divi-5-commands-every-power-user-should-know` | 429 | Too Many Requests | `docs/builder/command-center.md:126` |
-| `https://www.elegantthemes.com/blog/divi-resources/divi-5-launch-gift-design-system` | 429 | Too Many Requests | `docs/internals/library-import-json.md:13`; `docs/internals/library-import-json.md:568` |
-| `https://www.elegantthemes.com/blog/divi-resources/everything-you-need-to-know-about-composable-settings-in-divi-5` | 429 | Too Many Requests | `docs/builder/composable-settings-in-divi-5.md:218` |
-| `https://www.elegantthemes.com/blog/divi-resources/grid-styles-for-divi-5` | 429 | Too Many Requests | `docs/builder/css-grid.md:206` |
-| `https://www.elegantthemes.com/blog/divi-resources/how-editable-theme-builder-areas-improve-the-divi-5-workflow` | 429 | Too Many Requests | `docs/builder/theme-builder.md:226` |
-| `https://www.elegantthemes.com/blog/divi-resources/how-extend-attributes-helps-you-design-faster-in-divi-5` | 429 | Too Many Requests | `docs/builder/extend-attributes.md:140` |
-| `https://www.elegantthemes.com/blog/divi-resources/how-the-command-center-changes-the-divi-5-workflow` | 429 | Too Many Requests | `docs/builder/command-center.md:124` |
-| `https://www.elegantthemes.com/blog/divi-resources/how-to-add-hotspots-to-images-in-divi-5` | 429 | Too Many Requests | `docs/modules/image.md:262` |
-| `https://www.elegantthemes.com/blog/divi-resources/how-to-create-text-badges-in-divi-5` | 429 | Too Many Requests | `docs/modules/text.md:282` |
-| `https://www.elegantthemes.com/blog/divi-resources/part-10-mastering-flexbox-in-divi-5` | 429 | Too Many Requests | `docs/modules/part-10-mastering-flexbox-in-divi-5.md:97` |
-| `https://www.elegantthemes.com/blog/divi-resources/queueing-commands-in-divi-5-to-build-entire-layouts` | 429 | Too Many Requests | `docs/builder/command-center.md:125` |
-| `https://www.elegantthemes.com/blog/divi-resources/semantic-links-vs-dynamic-click-areas-in-divi-5` | 429 | Too Many Requests | `docs/builder/semantic-elements.md:98` |
-| `https://www.elegantthemes.com/blog/theme-releases/new-form-options-field-presets-focus-editing-and-cf7-module` | 429 | Too Many Requests | `docs/builder/settings-search.md:67`; `docs/modules/contact-form-7.md:20`; `docs/modules/contact-form-7.md:43`; `docs/modules/contact-form-7.md:87`; `docs/modules/contact-form.md:44` … (+4 more) |
-| `https://www.elegantthemes.com/blog/theme-releases/new-gradient-editor-gradient-variables-text-effects-and-more` | 429 | Too Many Requests | `docs/builder/design-variables.md:144`; `docs/builder/global-variables.md:124`; `docs/builder/gradient-builder.md:175` |
-| `https://www.elegantthemes.com/blog/theme-releases/variable-fonts` | 429 | Too Many Requests | `docs/builder/variable-fonts-and-text-styling.md:49` |
-| `https://www.elegantthemes.com/blog/theme-releases/variable-generator` | 429 | Too Many Requests | `docs/builder/advanced-units.md:113`; `docs/builder/design-variables.md:145`; `docs/builder/global-variables.md:125`; `docs/builder/relative-colors-hsl.md:115` |
+| `https://www.elegantthemes.com/account` | 404 | Not Found | `docs/builder/how-to-rollback-to-divi-4.md:58` |
 | `https://www.elegantthemes.com/blog/wordpress/css-grid-layout-system` | 404 | Not Found | `docs/builder/understanding-divi-s-css-grid-layout.md:342` |
-| `https://www.elegantthemes.com/blog/wordpress/divi-gallery` | 429 | Too Many Requests | `docs/builder/divi-5-theme-options.md:241` |
-| `https://www.elegantthemes.com/blog/wordpress/divi-theme-options` | 429 | Too Many Requests | `docs/builder/divi-5-theme-options.md:240` |
-| `https://www.elegantthemes.com/blog/wordpress/divi-woocommerce` | 429 | Too Many Requests | `docs/builder/divi-5-theme-options.md:242` |
-| `https://www.elegantthemes.com/blog/wordpress/understand-flex-justify-content-divi` | 429 | Too Many Requests | `docs/builder/understanding-divi-s-css-grid-layout.md:343` |
-| `https://www.elegantthemes.com/documentation/developers/` | 429 | Too Many Requests | `docs/api/hooks-filters.md:24` |
-| `https://www.elegantthemes.com/documentation/divi/customizer` | 429 | Too Many Requests | `docs/theme-options/customizer.md:20` |
-| `https://www.elegantthemes.com/documentation/divi/divi-condition-options` | 429 | Too Many Requests | `docs/builder/condition-options.md:27` |
-| `https://www.elegantthemes.com/documentation/divi/divi-multi-select-and-bulk-editing-features` | 429 | Too Many Requests | `docs/builder/multi-select-bulk-editing.md:26` |
-| `https://www.elegantthemes.com/documentation/divi/ecommerce-divi/` | 429 | Too Many Requests | `docs/modules/shop.md:21` |
-| `https://www.elegantthemes.com/documentation/divi/gradient-builder` | 429 | Too Many Requests | `docs/builder/gradient-builder.md:27` |
-| `https://www.elegantthemes.com/documentation/divi/post-navigation/` | 429 | Too Many Requests | `docs/modules/post-navigation.md:21` |
-| `https://www.elegantthemes.com/documentation/divi/responsive-preview-system` | 429 | Too Many Requests | `docs/builder/responsive-preview.md:26` |
+| `https://www.elegantthemes.com/blog/wordpress/divi-gallery` | 404 | Not Found | `docs/builder/divi-5-theme-options.md:241` |
+| `https://www.elegantthemes.com/blog/wordpress/divi-theme-options` | 404 | Not Found | `docs/builder/divi-5-theme-options.md:240` |
+| `https://www.elegantthemes.com/blog/wordpress/understand-flex-justify-content-divi` | 404 | Not Found | `docs/builder/understanding-divi-s-css-grid-layout.md:343` |
 | `https://www.elegantthemes.com/documentation/divi/theme-options/` | 429 | Too Many Requests | `docs/theme-options/ads.md:20`; `docs/theme-options/builder-settings.md:20`; `docs/theme-options/general.md:20`; `docs/theme-options/integration.md:20`; `docs/theme-options/layout.md:20` … (+3 more) |
 | `https://www.elegantthemes.com/documentation/divi/using-the-divi-layers-view` | 429 | Too Many Requests | `docs/builder/layers-view.md:26` |
 | `https://www.elegantthemes.com/documentation/divi/using-the-divi-support-center` | 429 | Too Many Requests | `docs/builder/support-center.md:26` |
 | `https://www.elegantthemes.com/documentation/divi/visual-builder/` | 429 | Too Many Requests | `docs/builder/visual-builder.md:27`; `docs/builder/visual-builder.md:31` |
+| `https://www.elegantthemes.com/marketplace/` | 429 | Too Many Requests | `docs/builder/backward-compatibility-and-third-party-divi-module-support.md:51`; `docs/builder/backward-compatibility-and-third-party-divi-module-support.md:94` |
 | `https://www.elegantthemes.com/marketplace/divi-contact-form-7/` | 429 | Too Many Requests | `docs/modules/contact-form-7.md:107` |
 | `https://www.elegantthemes.com/members-area/` | 429 | Too Many Requests | `docs/troubleshooting/report-bug.md:23` |
 | `https://www.elegantthemes.com/my-account/` | 429 | Too Many Requests | `docs/builder/install-and-activate-divi-5.md:27`; `docs/builder/install-and-activate-divi-5.md:70` |

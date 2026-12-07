@@ -1,0 +1,437 @@
+
+[33m │  [1mMaterial for MkDocs reaches end of life on May 5, 2027.[0m
+[33m │[0m  Critical fixes and security updates continue until that date.
+[33m │[0m
+[33m │[0m  Zensical is its maintained successor, built by the same team.
+[33m │[0m  Try it alongside MkDocs with your existing mkdocs.yml:
+[33m │[0m  [36m[4mhttps://zensical.org/docs/compatibility/mkdocs/migration/[0m
+
+[90m  To disable this warning, set NO_MKDOCS_2_WARNING=1.[0m
+
+INFO    -  Cleaning site directory
+INFO    -  Building documentation to directory: /home/runner/work/divi-docs/divi-docs/site
+INFO    -  A reference to 'modules/index.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/button-styling-reference.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/code.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/video.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/video-slider.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/comments.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/contact-form.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'modules/contact-form-7.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'builder/layers-view.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'builder/global-elements.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'css-reference/design-variables.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'css-reference/advanced-css-units.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  A reference to 'css-reference/relative-colors-hsl.md' is included in the 'nav' configuration, but this file is excluded from the built site.
+INFO    -  The following pages exist in the docs directory, but are not included in the "nav" configuration:
+  - assets/imports/16wells-dev-style-guide-test.md
+  - builder/advanced-content-management-using-dynamic-content-in-divi-5.md
+  - builder/advanced-styling-using-option-group-presets-in-divi-5.md
+  - builder/backward-compatibility-and-third-party-divi-module-support.md
+  - builder/build-custom-loops-using-loop-builder-in-divi-5.md
+  - builder/build-custom-templates-using-the-theme-builder-in-divi-5.md
+  - builder/building-templates-for-your-website-with-theme-builder-in-divi-5.md
+  - builder/collaboration-for-your-team-clients-and-agents-using-notes-in-divi-5.md
+  - builder/create-a-new-website-using-a-pre-made-starter-site.md
+  - builder/create-and-build-a-page-with-divi-5-from-scratch.md
+  - builder/create-and-build-a-page-with-divi-5-using-a-premade-layout.md
+  - builder/customize-the-divi-5-s-default-breakpoints.md
+  - builder/divi-5-theme-options.md
+  - builder/divi-5-update-status.md
+  - builder/divi-library-in-divi-5.md
+  - builder/editable-theme-builder-areas-in-divi-5.md
+  - builder/editing-and-customizing-theme-builder-templates-in-divi-5.md
+  - builder/exploring-divi-5-s-new-features.md
+  - builder/getting-started-with-divi-5-theme-builder.md
+  - builder/how-to-rollback-to-divi-4.md
+  - builder/how-to-safely-migrate-from-divi-4-to-divi-5.md
+  - builder/how-to-update-the-divi-5-theme.md
+  - builder/inspect-element-styles-using-divi-5-style-inspector.md
+  - builder/install-and-activate-divi-5.md
+  - builder/managing-theme-builder-templates-in-divi-5.md
+  - builder/multi-select-and-bulk-editing-in-divi-5.md
+  - builder/nested-options-presets-in-divi-5.md
+  - builder/new-gradient-editor-gradient-variables-text-effects-in-divi-5.md
+  - builder/responsive-editor-in-divi-5-visual-builder.md
+  - builder/setting-up-the-basic-website-design-system.md
+  - builder/the-grid-editor-in-divi-5.md
+  - builder/the-icon-manager-in-divi-5.md
+  - builder/the-support-center-in-divi-5.md
+  - builder/understanding-divi-s-css-grid-layout.md
+  - builder/understanding-divi-s-new-flexbox-layout.md
+  - builder/understanding-flex-align-items-options-in-divi-5.md
+  - builder/understanding-flex-column-class-options-in-divi-5.md
+  - builder/understanding-flex-column-structure-changes-in-divi-5.md
+  - builder/understanding-flex-horizontal-and-vertical-gap-in-divi-5.md
+  - builder/understanding-flex-justify-content-in-divi-5.md
+  - builder/understanding-flex-layout-direction-in-divi-5.md
+  - builder/understanding-flex-layout-wrapping-options-in-divi-5.md
+  - builder/understanding-flex-order-option-in-divi-5.md
+  - builder/understanding-flex-wrapping-alignment-options-in-divi-5.md
+  - builder/understanding-the-body-text-option-group-in-divi-5.md
+  - builder/understanding-the-captcha-text-option-group-in-divi-5.md
+  - builder/understanding-the-caption-text-option-group-in-divi-5.md
+  - builder/understanding-the-carousel-item-title-text-option-group-in-divi-5.md
+  - builder/understanding-the-comment-count-text-option-group-in-divi-5.md
+  - builder/understanding-the-comment-text-option-group-in-divi-5.md
+  - builder/understanding-the-currency-frequency-text-option-group-in-divi-5.md
+  - builder/understanding-the-description-text-option-group-in-divi-5.md
+  - builder/understanding-the-excluded-item-text-option-group-in-divi-5.md
+  - builder/understanding-the-filter-criteria-text-option-group-in-divi-5.md
+  - builder/understanding-the-form-title-text-option-group-in-divi-5.md
+  - builder/understanding-the-label-text-option-group-in-divi-5.md
+  - builder/understanding-the-link-text-option-group-in-divi-5.md
+  - builder/understanding-the-position-text-option-group-in-divi-5.md
+  - builder/understanding-the-price-text-option-group-in-divi-5.md
+  - builder/understanding-the-result-message-text-option-group-in-divi-5.md
+  - builder/understanding-the-separator-text-option-group-in-divi-5.md
+  - builder/understanding-the-subtitle-text-option-group-in-divi-5.md
+  - builder/use-theme-builder-to-customize-your-website-s-header-and-footer.md
+  - builder/variable-math-and-inline-content-in-divi-5.md
+  - builder/variable-modes-and-groups-in-divi-5.md
+  - builder/what-is-the-divi-5-migrator-system.md
+  - builder/why-divi-5-is-better-than-divi-4.md
+  - builder/workspaces-in-divi-5.md
+  - modules/divi-cloud-interface-overview-in-divi-5.md
+  - modules/getting-started-with-divi-cloud-in-divi-5.md
+  - modules/how-to-access-your-divi-cloud-in-divi-5.md
+  - modules/how-to-add-infinite-scroll-to-loops-in-divi-5.md
+  - modules/how-to-connect-the-email-optin-module-to-activecampaign.md
+  - modules/how-to-connect-the-email-optin-module-to-aweber.md
+  - modules/how-to-connect-the-email-optin-module-to-brevo.md
+  - modules/how-to-connect-the-email-optin-module-to-constantcontact.md
+  - modules/how-to-connect-the-email-optin-module-to-fluentcrm.md
+  - modules/how-to-connect-the-email-optin-module-to-hubspot.md
+  - modules/how-to-connect-the-email-optin-module-to-icontact.md
+  - modules/how-to-connect-the-email-optin-module-to-mailchimp.md
+  - modules/how-to-connect-the-email-optin-module-to-mailpoet.md
+  - modules/how-to-connect-the-payment-button-module-to-paypal.md
+  - modules/how-to-create-a-full-screen-slider-in-divi-5.md
+  - modules/how-to-create-a-one-page-website-in-divi-5.md
+  - modules/how-to-create-a-stripe-payment-link.md
+  - modules/how-to-delete-all-presets-and-global-variables-on-a-divi-website.md
+  - modules/how-to-display-the-footer-area-at-the-bottom-of-the-page.md
+  - modules/how-to-import-elements-from-divi-cloud-in-divi-5.md
+  - modules/how-to-import-local-divi-library-items-to-divi-cloud-in-divi-5.md
+  - modules/how-to-load-a-page-with-a-certain-tab-opened.md
+  - modules/how-to-organize-your-divi-cloud-items-in-divi-5.md
+  - modules/how-to-recover-missing-or-deleted-content-on-a-page.md
+  - modules/how-to-refresh-the-instagram-access-token.md
+  - modules/how-to-roll-back-to-a-previous-divi-5-version.md
+  - modules/how-to-save-divi-elements-to-divi-cloud-in-divi-5.md
+  - modules/how-to-save-premade-layouts-to-divi-cloud-in-divi-5.md
+  - modules/how-to-send-the-contact-form-s-message-to-multiple-e-mail-addresses-in-divi-5.md
+  - modules/how-to-set-a-row-to-be-fullwidth-in-divi-5.md
+  - modules/how-to-stop-background-video-at-the-last-frame-in-divi-5.md
+  - modules/part-1-what-to-prepare-before-building-your-divi-5-website.md
+  - modules/part-10-mastering-flexbox-in-divi-5.md
+  - modules/part-11-mastering-css-grid-in-divi-5.md
+  - modules/part-12-making-your-divi-5-website-fully-responsive.md
+  - modules/part-13-creating-interactive-off-canvas-elements-and-popups-in-divi-5.md
+  - modules/part-14-mastering-the-divi-5-loop-builder.md
+  - modules/part-15-the-divi-5-power-user-workflow.md
+  - modules/part-16-auditing-polishing-and-launching-your-divi-5-website.md
+  - modules/part-2-exploring-every-aspect-of-the-divi-5-interface.md
+  - modules/part-3-creating-a-divi-5-global-design-system-with-design-variables.md
+  - modules/part-4-mastering-divi-5-presets-for-faster-more-consistent-web-design.md
+  - modules/part-5-building-a-divi-5-homepage-from-scratch.md
+  - modules/part-6-building-a-custom-header-and-navigation-in-divi-5.md
+  - modules/part-7-building-a-custom-footer-in-divi-5.md
+  - modules/part-8-using-divi-5-s-theme-builder-to-create-global-website-templates.md
+  - modules/part-9-building-the-core-inner-pages-of-your-divi-5-website.md
+  - modules/the-chart-module-in-divi-5.md
+  - modules/the-divi-accordion-module.md
+  - modules/the-divi-ai-agent-in-divi-5.md
+  - modules/the-divi-audio-module.md
+  - modules/the-divi-bar-counters-module.md
+  - modules/the-divi-blog-module.md
+  - modules/the-divi-blurb-module.md
+  - modules/the-divi-button-module.md
+  - modules/the-divi-call-to-action-module.md
+  - modules/the-divi-circle-counter-module.md
+  - modules/the-divi-code-module.md
+  - modules/the-divi-comments-module.md
+  - modules/the-divi-contact-form-module.md
+  - modules/the-divi-countdown-timer-module.md
+  - modules/the-divi-divider-module.md
+  - modules/the-divi-email-optin-module.md
+  - modules/the-divi-filterable-portfolio-module.md
+  - modules/the-divi-gallery-module.md
+  - modules/the-divi-heading-module.md
+  - modules/the-divi-icon-module.md
+  - modules/the-divi-image-module.md
+  - modules/the-divi-login-module.md
+  - modules/the-divi-map-module.md
+  - modules/the-divi-number-counter-module.md
+  - modules/the-divi-person-module.md
+  - modules/the-divi-portfolio-module.md
+  - modules/the-divi-post-slider-module.md
+  - modules/the-divi-post-title-module.md
+  - modules/the-divi-pricing-tables-module.md
+  - modules/the-divi-search-module.md
+  - modules/the-divi-sidebar-module.md
+  - modules/the-divi-slider-module.md
+  - modules/the-divi-social-media-follow-module.md
+  - modules/the-divi-tabs-module.md
+  - modules/the-divi-testimonial-module.md
+  - modules/the-divi-text-module.md
+  - modules/the-divi-toggle-module.md
+  - modules/the-divi-video-module.md
+  - modules/the-divi-video-slider-module.md
+  - modules/the-divi-woo-breadcrumbs-module.md
+  - modules/the-divi-woo-cart-products-module.md
+  - modules/the-divi-woo-cart-totals-module.md
+  - modules/the-divi-woo-checkout-billing-module.md
+  - modules/the-divi-woo-checkout-details-module.md
+  - modules/the-divi-woo-checkout-information-module.md
+  - modules/the-divi-woo-checkout-payment-module.md
+  - modules/the-divi-woo-checkout-shipping-module.md
+  - modules/the-divi-woo-cross-sells-module.md
+  - modules/the-divi-woo-notice-module.md
+  - modules/the-divi-woo-product-add-to-cart-module.md
+  - modules/the-divi-woo-product-description-module.md
+  - modules/the-divi-woo-product-gallery-module.md
+  - modules/the-divi-woo-product-images-module.md
+  - modules/the-divi-woo-product-information-module.md
+  - modules/the-divi-woo-product-meta-module.md
+  - modules/the-divi-woo-product-price-module.md
+  - modules/the-divi-woo-product-rating-module.md
+  - modules/the-divi-woo-product-reviews-module.md
+  - modules/the-divi-woo-product-stock-module.md
+  - modules/the-divi-woo-product-tabs-module.md
+  - modules/the-divi-woo-product-title-module.md
+  - modules/the-divi-woo-product-upsell-module.md
+  - modules/the-divi-woo-products-module.md
+  - modules/the-divi-woo-related-products-module.md
+  - modules/the-gravity-form-module-in-divi-5.md
+  - modules/the-imagely-gallery-module-in-divi-5.md
+  - modules/the-payment-button-module-in-divi-5.md
+  - modules/the-row-in-divi-5.md
+  - modules/the-section-in-divi-5.md
+  - modules/the-slot-module-in-divi-5.md
+  - modules/the-tooltip-module-in-divi-5.md
+  - modules/using-divi-animation-options.md
+  - modules/using-divi-background-options.md
+  - modules/using-divi-border-options.md
+  - modules/using-divi-box-shadow-options.md
+  - modules/using-divi-dynamic-content-options.md
+  - modules/using-divi-position-options.md
+  - modules/using-divi-sizing-options.md
+  - modules/using-divi-spacing-options.md
+  - modules/using-divi-transform-options.md
+  - modules/using-divi-transition-options.md
+  - modules/using-divi-visibility-options.md
+  - modules/where-do-i-get-access-to-the-perk-discounts-or-black-friday-cyber-monday-divi-5-design-system.md
+  - troubleshooting/how-to-connect-the-instagram-feed-module-with-an-instagram-account-in-divi-5.md
+  - troubleshooting/how-to-control-the-contact-form-module-s-field-widths-in-divi-5.md
+  - troubleshooting/how-to-convert-a-global-element-to-a-non-global-element-in-divi-5.md
+  - troubleshooting/how-to-create-a-custom-search-results-page-in-divi-5-using-theme-builder.md
+  - troubleshooting/how-to-display-posts-in-a-grid-layout-on-archive-pages-using-divi-5-theme-builder.md
+  - troubleshooting/how-to-fix-the-dropdown-menu-that-s-cut-off-or-hidden-behind-page-content-in-divi-5.md
+  - troubleshooting/how-to-troubleshoot-menu-issues-after-an-update-in-divi-5.md
+  - troubleshooting/how-to-use-the-divi-5-black-friday-2025-freebies.md
+  - troubleshooting/how-to-use-the-divi-5-black-friday-2026.md
+  - troubleshooting/why-the-hamburger-menu-icon-is-invisible-or-unclickable-in-divi-5.md
+  - troubleshooting/why-the-live-page-looks-different-from-the-visual-builder-in-divi-5.md
+  - troubleshooting/why-the-page-is-blank-or-missing-content-on-the-live-site-in-divi-5.md
+  - troubleshooting/why-the-site-shows-the-wrong-header-or-a-menu-listing-every-page-in-divi-5.md
+INFO    -  Doc file 'index.md' contains a link to 'modules/index.md' which is excluded from the built site.
+INFO    -  Doc file 'index.md' contains a link to 'modules/index.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/index.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/index.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/add-duplicate-remove.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/add-duplicate-remove.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/advanced-styling-using-option-group-presets-in-divi-5.md' contains a link '../assets/screenshots/builder/advanced-styling-using-option-group-presets-in-divi-5/overview.png', but the target 'assets/screenshots/builder/advanced-styling-using-option-group-presets-in-divi-5/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/build-custom-loops-using-loop-builder-in-divi-5.md' contains a link '../assets/screenshots/builder/loop-builder/overview.png', but the target 'assets/screenshots/builder/loop-builder/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/build-custom-templates-using-the-theme-builder-in-divi-5.md' contains a link '../assets/screenshots/builder/build-custom-templates/overview.png', but the target 'assets/screenshots/builder/build-custom-templates/overview.png' is not found among documentation files.
+INFO    -  new_badge: Marked 'builder/collaboration-for-your-team-clients-and-agents-using-notes-in-divi-5.md' as new (0 days old, threshold: 30)
+WARNING -  Doc file 'builder/create-a-new-website-using-a-pre-made-starter-site.md' contains a link '../assets/screenshots/builder/create-a-new-website-using-a-pre-made-starter-site/overview.png', but the target 'assets/screenshots/builder/create-a-new-website-using-a-pre-made-starter-site/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/overview.png', but the target 'assets/screenshots/builder/create-page-from-scratch/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-1-create-page.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-1-create-page.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-2-launch-builder.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-2-launch-builder.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-3-add-section.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-3-add-section.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-4-add-heading.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-4-add-heading.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-5-add-text.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-5-add-text.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-6-add-button.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-6-add-button.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-7-add-services.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-7-add-services.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-8-add-cta.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-8-add-cta.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-9-layers-panel.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-9-layers-panel.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-10-responsive-preview.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-10-responsive-preview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/step-12-publish.png', but the target 'assets/screenshots/builder/create-page-from-scratch/step-12-publish.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/pattern-hero-cta.png', but the target 'assets/screenshots/builder/create-page-from-scratch/pattern-hero-cta.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/pattern-services-grid.png', but the target 'assets/screenshots/builder/create-page-from-scratch/pattern-services-grid.png' is not found among documentation files.
+WARNING -  Doc file 'builder/create-and-build-a-page-with-divi-5-from-scratch.md' contains a link '../assets/screenshots/builder/create-page-from-scratch/pattern-testimonials.png', but the target 'assets/screenshots/builder/create-page-from-scratch/pattern-testimonials.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/overview.png', but the target 'assets/screenshots/builder/divi-5-theme-options/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-general.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-general.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-navigation.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-navigation.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-builder.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-builder.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-layout.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-layout.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-seo.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-seo.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-integration.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-integration.png' is not found among documentation files.
+WARNING -  Doc file 'builder/divi-5-theme-options.md' contains a link '../assets/screenshots/builder/divi-5-theme-options/settings-updates.png', but the target 'assets/screenshots/builder/divi-5-theme-options/settings-updates.png' is not found among documentation files.
+INFO    -  Doc file 'builder/divi-5-update-status.md' contains a link to 'modules/index.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/divi-library-in-divi-5.md' contains a link '../assets/screenshots/builder/divi-library-in-divi-5/overview.png', but the target 'assets/screenshots/builder/divi-library-in-divi-5/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/overview.png', but the target 'assets/screenshots/builder/exploring-new-features/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/flexbox-layout.png', but the target 'assets/screenshots/builder/exploring-new-features/flexbox-layout.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/grid-layout.png', but the target 'assets/screenshots/builder/exploring-new-features/grid-layout.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/nested-modules.png', but the target 'assets/screenshots/builder/exploring-new-features/nested-modules.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/loop-builder.png', but the target 'assets/screenshots/builder/exploring-new-features/loop-builder.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/group-carousel.png', but the target 'assets/screenshots/builder/exploring-new-features/group-carousel.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/lottie-module.png', but the target 'assets/screenshots/builder/exploring-new-features/lottie-module.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/icon-list-module.png', but the target 'assets/screenshots/builder/exploring-new-features/icon-list-module.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/design-variables.png', but the target 'assets/screenshots/builder/exploring-new-features/design-variables.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/style-inspector.png', but the target 'assets/screenshots/builder/exploring-new-features/style-inspector.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/command-center.png', but the target 'assets/screenshots/builder/exploring-new-features/command-center.png' is not found among documentation files.
+WARNING -  Doc file 'builder/exploring-divi-5-s-new-features.md' contains a link '../assets/screenshots/builder/exploring-new-features/interactions.png', but the target 'assets/screenshots/builder/exploring-new-features/interactions.png' is not found among documentation files.
+INFO    -  new_badge: Marked 'builder/how-to-update-the-divi-5-theme.md' as new (0 days old, threshold: 30)
+WARNING -  Doc file 'builder/inspect-element-styles-using-divi-5-style-inspector.md' contains a link '../assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/overview.png', but the target 'assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/inspect-element-styles-using-divi-5-style-inspector.md' contains a link '../assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/settings-styles.png', but the target 'assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/settings-styles.png' is not found among documentation files.
+WARNING -  Doc file 'builder/inspect-element-styles-using-divi-5-style-inspector.md' contains a link '../assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/settings-content.png', but the target 'assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/settings-content.png' is not found among documentation files.
+WARNING -  Doc file 'builder/inspect-element-styles-using-divi-5-style-inspector.md' contains a link '../assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/settings-presets.png', but the target 'assets/screenshots/builder/inspect-element-styles-using-divi-5-style-inspector/settings-presets.png' is not found among documentation files.
+INFO    -  Doc file 'builder/keyboard-shortcuts.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/left-sidebar.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/left-sidebar.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/library.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/library.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/multi-select-bulk-editing.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/nested-modules.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/nested-rows.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/nested-rows.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/new-form-field-options-in-divi-5.md' contains a link '../assets/screenshots/builder/new-form-field-options/overview.png', but the target 'assets/screenshots/builder/new-form-field-options/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/new-form-field-options-in-divi-5.md' contains a link '../assets/screenshots/builder/new-form-field-options/field-options-harmony.png', but the target 'assets/screenshots/builder/new-form-field-options/field-options-harmony.png' is not found among documentation files.
+WARNING -  Doc file 'builder/new-form-field-options-in-divi-5.md' contains a link '../assets/screenshots/builder/new-form-field-options/focus-checked-states.png', but the target 'assets/screenshots/builder/new-form-field-options/focus-checked-states.png' is not found among documentation files.
+INFO    -  Doc file 'builder/new-form-field-options-in-divi-5.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/page-manager.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/responsive-editor-in-divi-5-visual-builder.md' contains a link '../assets/screenshots/builder/responsive-editor/overview.png', but the target 'assets/screenshots/builder/responsive-editor/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/responsive-editor-in-divi-5-visual-builder.md' contains a link '../assets/screenshots/builder/responsive-editor/panel.png', but the target 'assets/screenshots/builder/responsive-editor/panel.png' is not found among documentation files.
+INFO    -  Doc file 'builder/right-click-menus.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/theme-builder.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/overview.png', but the target 'assets/screenshots/builder/css-grid-layout/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/settings-gaps.png', but the target 'assets/screenshots/builder/css-grid-layout/settings-gaps.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/settings-alignment.png', but the target 'assets/screenshots/builder/css-grid-layout/settings-alignment.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/offset-rules.png', but the target 'assets/screenshots/builder/css-grid-layout/offset-rules.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/pattern-magazine.png', but the target 'assets/screenshots/builder/css-grid-layout/pattern-magazine.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/pattern-dashboard.png', but the target 'assets/screenshots/builder/css-grid-layout/pattern-dashboard.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-css-grid-layout.md' contains a link '../assets/screenshots/builder/css-grid-layout/pattern-gallery.png', but the target 'assets/screenshots/builder/css-grid-layout/pattern-gallery.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-new-flexbox-layout.md' contains a link '../assets/screenshots/builder/flexbox-layout/overview.png', but the target 'assets/screenshots/builder/flexbox-layout/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-divi-s-new-flexbox-layout.md' contains a link '../assets/screenshots/builder/flexbox-layout/pattern-equal-columns.png', but the target 'assets/screenshots/builder/flexbox-layout/pattern-equal-columns.png' is not found among documentation files.
+INFO    -  Doc file 'builder/understanding-divi-s-new-flexbox-layout.md' contains a link to 'modules/index.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/understanding-flex-column-structure-changes-in-divi-5.md' contains a link '../assets/screenshots/builder/flex-column-structure/overview.png', but the target 'assets/screenshots/builder/flex-column-structure/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-flex-column-structure-changes-in-divi-5.md' contains a link '../assets/screenshots/builder/flex-column-structure/controls.png', but the target 'assets/screenshots/builder/flex-column-structure/controls.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-flex-layout-direction-in-divi-5.md' contains a link '../assets/screenshots/builder/flex-layout-direction/overview.png', but the target 'assets/screenshots/builder/flex-layout-direction/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-flex-layout-direction-in-divi-5.md' contains a link '../assets/screenshots/builder/flex-layout-direction/settings.png', but the target 'assets/screenshots/builder/flex-layout-direction/settings.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-grid-offset-rules-in-divi-5.md' contains a link '../assets/screenshots/builder/grid-offset-rules/overview.png', but the target 'assets/screenshots/builder/grid-offset-rules/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-grid-offset-rules-in-divi-5.md' contains a link '../assets/screenshots/builder/grid-offset-rules/settings-design.png', but the target 'assets/screenshots/builder/grid-offset-rules/settings-design.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-grid-offset-rules-in-divi-5.md' contains a link '../assets/screenshots/builder/grid-offset-rules/pattern-alternating-span.png', but the target 'assets/screenshots/builder/grid-offset-rules/pattern-alternating-span.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-grid-offset-rules-in-divi-5.md' contains a link '../assets/screenshots/builder/grid-offset-rules/pattern-hero-item.png', but the target 'assets/screenshots/builder/grid-offset-rules/pattern-hero-item.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-grid-offset-rules-in-divi-5.md' contains a link '../assets/screenshots/builder/grid-offset-rules/pattern-every-n.png', but the target 'assets/screenshots/builder/grid-offset-rules/pattern-every-n.png' is not found among documentation files.
+WARNING -  Doc file 'builder/understanding-the-checkbox-option-group-in-divi-5.md' contains a link '../assets/screenshots/builder/checkbox-option-group/overview.png', but the target 'assets/screenshots/builder/checkbox-option-group/overview.png' is not found among documentation files.
+INFO    -  Doc file 'builder/understanding-the-comment-count-text-option-group-in-divi-5.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/understanding-the-fields-option-group-in-divi-5.md' contains a link '../assets/screenshots/builder/fields-option-group/overview.png', but the target 'assets/screenshots/builder/fields-option-group/overview.png' is not found among documentation files.
+INFO    -  Doc file 'builder/understanding-the-fields-option-group-in-divi-5.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+WARNING -  Doc file 'builder/understanding-the-radio-option-group-in-divi-5.md' contains a link '../assets/screenshots/builder/radio-option-group/overview.png', but the target 'assets/screenshots/builder/radio-option-group/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/overview.png', but the target 'assets/screenshots/builder/variable-generator/overview.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/manager-location.png', but the target 'assets/screenshots/builder/variable-generator/manager-location.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/color-palette-generator.png', but the target 'assets/screenshots/builder/variable-generator/color-palette-generator.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/fluid-sizing-generator.png', but the target 'assets/screenshots/builder/variable-generator/fluid-sizing-generator.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/token-families.png', but the target 'assets/screenshots/builder/variable-generator/token-families.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/customize-scale.png', but the target 'assets/screenshots/builder/variable-generator/customize-scale.png' is not found among documentation files.
+WARNING -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link '../assets/screenshots/builder/variable-generator/results-preview.png', but the target 'assets/screenshots/builder/variable-generator/results-preview.png' is not found among documentation files.
+INFO    -  Doc file 'builder/variable-generator-in-divi-5.md' contains a link to 'css-reference/advanced-css-units.md' which is excluded from the built site.
+INFO    -  new_badge: Marked 'builder/variable-modes-and-groups-in-divi-5.md' as new (0 days old, threshold: 30)
+INFO    -  Doc file 'builder/vb-interface.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/vb-interface.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/visual-builder.md' contains a link to 'modules/index.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/visual-builder.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/visual-builder.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/visual-builder.md' contains a link to 'modules/index.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/visual-builder.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/wireframe-view.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/wireframe-view.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'builder/wireframe-view.md' contains a link to 'builder/layers-view.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/index.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/index.md' contains a link to 'css-reference/advanced-css-units.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/index.md' contains a link to 'css-reference/relative-colors-hsl.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/class-reference.md' contains a link to 'css-reference/advanced-css-units.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/class-reference.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/class-reference.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/class-reference.md' contains a link to 'css-reference/advanced-css-units.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/common-overrides.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/common-overrides.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/common-overrides.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/common-overrides.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/design-system-workflow.md' contains a link to 'css-reference/relative-colors-hsl.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/design-system-workflow.md' contains a link to 'css-reference/advanced-css-units.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/design-system-workflow.md' contains a link to 'css-reference/design-variables.md' which is excluded from the built site.
+INFO    -  Doc file 'css-reference/design-system-workflow.md' contains a link to 'css-reference/advanced-css-units.md' which is excluded from the built site.
+INFO    -  Doc file 'internals/library-import-json.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/audio.md' contains a link to 'modules/video.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/audio.md' contains a link to 'modules/video-slider.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/audio.md' contains a link to 'modules/code.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/audio.md' contains a link to 'modules/video.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/audio.md' contains a link to 'modules/video-slider.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/button.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/countdown-timer.md' contains a link to 'modules/code.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/email-optin.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/email-optin.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/email-optin.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/fullwidth-map.md' contains a link to 'modules/code.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/fullwidth-slider.md' contains a link to 'modules/video-slider.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/fullwidth-slider.md' contains a link to 'modules/video-slider.md' which is excluded from the built site.
+WARNING -  Doc file 'modules/group-carousel.md' contains a link '../assets/screenshots/modules/group-carousel/element.png', but the target 'assets/screenshots/modules/group-carousel/element.png' is not found among documentation files.
+WARNING -  Doc file 'modules/group.md' contains a link '../assets/screenshots/modules/group/element.png', but the target 'assets/screenshots/modules/group/element.png' is not found among documentation files.
+WARNING -  Doc file 'modules/heading.md' contains a link '../assets/screenshots/modules/heading/element.png', but the target 'assets/screenshots/modules/heading/element.png' is not found among documentation files.
+WARNING -  Doc file 'modules/hero.md' contains a link '../assets/screenshots/modules/hero/element.png', but the target 'assets/screenshots/modules/hero/element.png' is not found among documentation files.
+WARNING -  Doc file 'modules/icon-list.md' contains a link '../assets/screenshots/modules/icon-list/element.png', but the target 'assets/screenshots/modules/icon-list/element.png' is not found among documentation files.
+WARNING -  Doc file 'modules/image.md' contains a link '../assets/screenshots/modules/image/element.png', but the target 'assets/screenshots/modules/image/element.png' is not found among documentation files.
+INFO    -  Doc file 'modules/login.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/login.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/lottie.md' contains a link to 'modules/video.md' which is excluded from the built site.
+WARNING -  Doc file 'modules/lottie.md' contains a link '../assets/screenshots/modules/lottie/element.png', but the target 'assets/screenshots/modules/lottie/element.png' is not found among documentation files.
+INFO    -  Doc file 'modules/lottie.md' contains a link to 'modules/video.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/map.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+WARNING -  Doc file 'modules/pagination.md' contains a link '../assets/screenshots/modules/pagination/element.png', but the target 'assets/screenshots/modules/pagination/element.png' is not found among documentation files.
+INFO    -  Doc file 'modules/post-content.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/post-content.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/post-title.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/slider.md' contains a link to 'modules/video-slider.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/slider.md' contains a link to 'modules/video-slider.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/text.md' contains a link to 'modules/code.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/text.md' contains a link to 'modules/code.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-countdown-timer-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-gallery-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-tabs-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-testimonial-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-text-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-toggle-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-video-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-video-slider-module.md' contains a link to 'modules/using-divi-filter-and-blend-mode-options.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-cross-sells-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-description-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-images-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-information-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-price-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-rating-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-reviews-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-stock-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-product-title-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/the-divi-woo-related-products-module.md' contains a link to 'modules/divi-woocommerce-modules.md' which is excluded from the built site.
+WARNING -  Doc file 'modules/the-row-in-divi-5.md' contains a link '../assets/screenshots/modules/the-row/overview.png', but the target 'assets/screenshots/modules/the-row/overview.png' is not found among documentation files.
+WARNING -  Doc file 'modules/the-section-in-divi-5.md' contains a link '../assets/screenshots/modules/the-section/overview.png', but the target 'assets/screenshots/modules/the-section/overview.png' is not found among documentation files.
+INFO    -  Doc file 'modules/woo-checkout-billing.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/woo-checkout-information.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/woo-checkout-shipping.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/woo-product-reviews.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'modules/woo-product-reviews.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/button-styling-reference.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/contact-form-7.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/contact-form.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/contact-form-7.md' which is excluded from the built site.
+INFO    -  Doc file 'options-groups/fields.md' contains a link to 'modules/comments.md' which is excluded from the built site.
+WARNING -  Doc file 'troubleshooting/how-to-create-the-ken-burns-effect-in-divi-5.md' contains a link '../assets/screenshots/troubleshooting/ken-burns/step-1.png', but the target 'assets/screenshots/troubleshooting/ken-burns/step-1.png' is not found among documentation files.
+WARNING -  Doc file 'troubleshooting/how-to-create-the-ken-burns-effect-in-divi-5.md' contains a link '../assets/screenshots/troubleshooting/ken-burns/step-2.png', but the target 'assets/screenshots/troubleshooting/ken-burns/step-2.png' is not found among documentation files.
+INFO    -  new_badge: Marked 'troubleshooting/how-to-use-the-divi-5-black-friday-2026.md' as new (0 days old, threshold: 30)
+INFO    -  Doc file 'troubleshooting/import-library-elements.md' contains a link to 'builder/global-elements.md' which is excluded from the built site.
+INFO    -  Documentation built in 10.77 seconds
