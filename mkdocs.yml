@@ -923,6 +923,7 @@ nav:
     - Overview: recipes/index.md
     - Import Design Systems: recipes/import-design-systems.md
     - Filterable Gallery: recipes/divi5-filterable-gallery.md
+    - Anchor Links (ID Bookmarks): recipes/anchor-links-id-bookmarks.md
   - Troubleshooting:
     - Overview: troubleshooting/index.md
     - Divi 5 FAQ: troubleshooting/divi5-faq.md

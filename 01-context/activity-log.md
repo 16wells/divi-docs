@@ -25,6 +25,12 @@
 
 ## Session Entries (newest first)
 
+### 2026-12-19 - Claude Code on the Web - Added anchor links recipe (draft)
+
+- Added `docs/recipes/anchor-links-id-bookmarks.md`, the nav entry in `mkdocs.yml`, and a line in `docs/recipes/index.md`. `mkdocs build` passes with no warnings on the new page.
+- Skip's spec was cut off mid-sentence (after the Custom Attributes "Attribute value" step). Part 2 is a Needs Testing stub using only documented facts.
+- Queued: remaining spec from Skip, then verify Part 2 on 16wells.dev.
+
 ### 2026-10-01 — Claude Code on the Web — Fixed the 11 unrelated table mismatches
 
 - Skip said "continue on the mismatches," picking up the 11 escaped-pipe-suspected instances flagged (but not investigated) at the end of the previous session.
