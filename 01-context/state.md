@@ -20,10 +20,10 @@
 
 > What is actively being worked on right now — the next concrete action, the surface it's happening on, and the step within that work.
 
-- **Focus:** Both table-mismatch issues from 2026-10-01 are now fixed, pushed, and deployed — the 36-file AUTO-ADDED defect and the 11 unrelated escaped-pipe issues found during its verification sweep. `state.md` itself is still stale on the broader picture (last full refresh 2026-08-10; ~8 weeks of unaudited bot commits — see Resume Notes).
+- **Focus:** New recipe `docs/recipes/anchor-links-id-bookmarks.md` is complete and in draft PR #5 (branch `claude/adoring-fermi-0486l0`). Part 1 (set the ID) is documented; Part 2 (link to `#id`) stays labeled Needs Testing until Skip verifies it on 16wells.dev. Earlier table-mismatch work from 2026-10-01 is done; the broader state.md audit is still pending (see Resume Notes).
 - **Surface:** Claude Code on the Web
-- **Step:** Done for this pass. No action required unless picking up the broader state.md refresh, the ~50-page manual enrichment, or screenshots.
-- **Last touched file(s):** 7 module pages (pipe-escaping + one garbled-row fix), `01-context/insights.md`, `01-context/activity-log.md`, this file.
+- **Step:** Waiting on Skip to run the recipe's test checklist on 16wells.dev, then flip Part 2 to Documented and take PR #5 out of draft.
+- **Last touched file(s):** `docs/recipes/anchor-links-id-bookmarks.md`, `docs/recipes/index.md`, `mkdocs.yml`, `01-context/activity-log.md`, this file.
 
 ---
 
@@ -31,7 +31,7 @@
 
 > Open questions blocking forward motion. Each item should state the question and the explicit options on the table — not "we need to discuss X" but "X: option A is …, option B is …, leaning toward A because …."
 
-None — agent is unblocked. (Prior item — the 36-file malformed-table fix — was closed 2026-10-01, option A as Skip directed; see `decisions-log.md`.)
+Verify Part 2 of the anchor links recipe on 16wells.dev (checklist is on the page), then confirm so it can be marked Documented. Otherwise the agent is unblocked. (Prior item — the 36-file malformed-table fix — was closed 2026-10-01, option A as Skip directed; see `decisions-log.md`.)
 
 ---
 
@@ -116,4 +116,4 @@ None — agent is unblocked. (Prior item — the 36-file malformed-table fix —
 
 ---
 
-*Last updated: 2026-11-04 by Claude Code (Components, MCP status, release history, 4 stubs rewritten, variable fonts; see activity-log). Prior: 2026-10-01 by Claude Code (fixed the 11 unrelated escaped-pipe/garbled-row table mismatches — pushed and deployed; docs/modules/ now has zero table structural defects)*
+*Last updated: 2026-12-19 by Claude Code (anchor links recipe, draft PR #5). Prior: 2026-11-04 by Claude Code (Components, MCP status, release history, 4 stubs rewritten, variable fonts; see activity-log). Prior: 2026-10-01 by Claude Code (fixed the 11 unrelated escaped-pipe/garbled-row table mismatches — pushed and deployed; docs/modules/ now has zero table structural defects)*
