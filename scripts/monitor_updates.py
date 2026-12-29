@@ -31,6 +31,7 @@ import sys
 import time
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlparse
 
 try:
     import requests
@@ -298,7 +299,7 @@ def parse_local_settings(content: str) -> dict:
                 setting_name = cells[0]
                 setting_type = cells[1]
                 description = cells[2] if len(cells) == 3 else cells[-1]
-                description = re.sub(r"\s*<!--.*?-->\s*$", "", description).strip()
+                description = re.sub(r"\s*<!--.*?--!?>\s*$", "", description).strip()
                 if current_tab not in settings_by_tab:
                     settings_by_tab[current_tab] = []
                 settings_by_tab[current_tab].append({
@@ -556,7 +557,7 @@ def check_source_changes(docs_dir: str) -> list:
     # Filter to only help.elegantthemes.com URLs
     et_docs = {
         url: path for url, path in known_urls.items()
-        if "help.elegantthemes.com" in url
+        if urlparse(url).hostname == "help.elegantthemes.com"
     }
 
     total = len(et_docs)
