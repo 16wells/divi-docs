@@ -299,7 +299,7 @@ def parse_local_settings(content: str) -> dict:
                 setting_name = cells[0]
                 setting_type = cells[1]
                 description = cells[2] if len(cells) == 3 else cells[-1]
-                description = re.sub(r"\s*<!--.*?--!?>\s*$", "", description).strip()
+                description = re.sub(r"\s*<!--.*?--!?>\s*$", "", description, flags=re.DOTALL).strip()
                 if current_tab not in settings_by_tab:
                     settings_by_tab[current_tab] = []
                 settings_by_tab[current_tab].append({
