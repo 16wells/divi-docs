@@ -25,6 +25,12 @@
 
 ## Session Entries (newest first)
 
+### 2026-12-19 - Claude Code on the Web - Anchor links recipe (draft PR #5)
+
+- Added `docs/recipes/anchor-links-id-bookmarks.md` with Part 1 (set the ID, Documented), Part 2 (link to `#id`, Needs Testing), a 16wells.dev test checklist, troubleshooting and related links. Added the nav entry in `mkdocs.yml` and a line in `docs/recipes/index.md`.
+- Skip's first paste was truncated; he re-sent the full spec. PR #5 stays a draft.
+- Queued: Skip verifies Part 2 on 16wells.dev, then the page is relabeled Documented.
+
 ### 2026-10-01 — Claude Code on the Web — Fixed the 11 unrelated table mismatches
 
 - Skip said "continue on the mismatches," picking up the 11 escaped-pipe-suspected instances flagged (but not investigated) at the end of the previous session.
